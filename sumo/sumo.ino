@@ -15,6 +15,10 @@ Estado estado = AGUARDANDO_START;
 void setup() {
     Serial.begin(115200);
 
+    // TB6612FNG: habilita o driver (STBY). LOW = motores soltos.
+    pinMode(PIN_STBY, OUTPUT);
+    digitalWrite(PIN_STBY, HIGH);
+
     MotorPinos esq = {PIN_MOTOR_A_IN1, PIN_MOTOR_A_IN2, PIN_MOTOR_A_PWM};
     MotorPinos dir = {PIN_MOTOR_B_IN1, PIN_MOTOR_B_IN2, PIN_MOTOR_B_PWM};
     motor_iniciar(esq, dir);

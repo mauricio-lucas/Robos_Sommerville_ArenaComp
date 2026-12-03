@@ -19,6 +19,15 @@ bool sobreLinha(void) {
 void setup() {
     Serial.begin(115200);
 
+    // ESP8266: manter a escala de PWM 0–255 do Uno (default da placa é 0–1023)
+#if defined(ESP8266) || defined(ESP32)
+    analogWriteRange(255);
+#endif
+
+    // TB6612FNG: habilita o driver (STBY). LOW = motores soltos.
+    pinMode(PIN_STBY, OUTPUT);
+    digitalWrite(PIN_STBY, HIGH);
+
     MotorPinos esq = {PIN_MOTOR_A_IN1, PIN_MOTOR_A_IN2, PIN_MOTOR_A_PWM};
     MotorPinos dir = {PIN_MOTOR_B_IN1, PIN_MOTOR_B_IN2, PIN_MOTOR_B_PWM};
     motor_iniciar(esq, dir);

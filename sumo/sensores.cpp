@@ -1,27 +1,32 @@
 // ============================================================
 //  MÓDULO SENSORES — implementação
-//  Usa bibliotecas C++ da Adafruit (por isso é .cpp e não .c):
-//  - Adafruit TCA9548A : multiplexador I2C
-//  - Adafruit VL53L0X  : sensor laser
+//  Usa a biblioteca Adafruit_VL53L0X (por isso é .cpp e não .c).
+//  O TCA9548A (mux I2C) não precisa de biblioteca: selecionar o
+//  canal é escrever 1 byte (bitmask) no endereço do mux.
 // ============================================================
 #include "sensores.h"
 #include "config.h"
 
 #include <Wire.h>
-#include <Adafruit_TCA9548A.h>
 #include <Adafruit_VL53L0X.h>
 
-Adafruit_TCA9548A mux(ENDERECO_MUX);
 Adafruit_VL53L0X laser_frente;
+
+// Seleciona o canal do TCA9548A (bitmask 1<<canal)
+bool mux_selecionar_canal(uint8_t canal) {
+    Wire.beginTransmission(ENDERECO_MUX);
+    Wire.write((uint8_t)(1 << canal));
+    return Wire.endTransmission() == 0;
+}
 
 bool sensores_iniciar(void) {
     pinMode(PIN_BORDA_TRIG, OUTPUT);
     pinMode(PIN_BORDA_ECHO, INPUT);
 
-    if (!mux.begin()) return false;
+    Wire.begin();
+    if (!mux_selecionar_canal(CANAL_LASER_FRENTE)) return false;
 
     // Coloca o laser isolado no canal 0 do mux e inicia
-    mux.selectChannel(CANAL_LASER_FRENTE);
     if (!laser_frente.begin(0x29)) return false;
     laser_frente.startRangeContinuous();
 
@@ -30,7 +35,7 @@ bool sensores_iniciar(void) {
 
 int16_t sensores_ler_oponente_mm(void) {
     // garante que estamos falando com o canal certo
-    mux.selectChannel(CANAL_LASER_FRENTE);
+    mux_selecionar_canal(CANAL_LASER_FRENTE);
 
     VL53L0X_RangingMeasurementData_t medicao;
     laser_frente.rangingTest(&medicao, false);

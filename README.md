@@ -5,18 +5,27 @@
 Firmware dos dois robôs da gincana universitária:
 
 - **`sumo/`** — robô de sumô: encontra o oponente (VL53L0X via TCA9548A), empurra para fora e não cai da borda (HC-SR04 para baixo).
-- **`rampa/`** — robô sobe-rampa: segue linha com sensor IR TCRT5000.
+- **`rampa/`** — robô sobe-rampa: segue linha com sensor IR TCRT5000, na **NodeMCU v3 (ESP8266)**.
 
 Documentação do projeto (orçamento, cronograma, riscos): [`plano-execucao.md`](plano-execucao.md).
 Primeira vez contribuindo? → [`CONTRIBUTING.md`](CONTRIBUTING.md) (tutorial de clone/commit para iniciantes).
 
 ## ⚡ Como Executar
 
-**Pré-requisitos:** Arduino IDE 2.x e cabo USB (tipo B) do Arduino Uno.
+**Opção A — PlatformIO Core (recomendado):** o ambiente da máquina (NixOS, porta serial, toolchains) fica no repositório local, um nível acima deste (`../shell.nix` + `../pio`). Lá:
+
+```bash
+nix-shell
+./pio rampa          # compila a NodeMCU
+./pio rampa upload   # grava
+./pio sumo           # compila/grava o Uno (sumo)
+```
+
+**Opção B — Arduino IDE:** pré-requisitos: Arduino IDE 2.x e cabo USB (tipo B para o Uno; micro-USB para a NodeMCU).
 
 1. **Instalar bibliotecas** (só para o sumô): *Sketch → Include Library → Manage Libraries* → buscar e instalar:
    - `Adafruit VL53L0X`
-   - `Adafruit TCA9548A`
+   - (o TCA9548A não precisa de biblioteca — o canal é selecionado direto via `Wire`, ver `sumo/sensores.cpp`)
 2. **Abrir o sketch:** *File → Open* → `sumo/sumo.ino` ou `rampa/rampa.ino`
    (a IDE carrega a pasta inteira — os módulos `.c/.h` na mesma pasta são compilados junto).
 3. **Selecionar a placa e a porta:** *Tools → Board → Arduino Uno*; *Tools → Port* → a porta em que o Uno apareceu (algo como `/dev/ttyUSB0` ou `/dev/ttyACM0`).
@@ -34,22 +43,24 @@ Robos_Sommerville_ArenaComp/
 ├── plano-execucao.md      # plano completo: orçamento, cronograma, riscos
 ├── docs/                  # esquemas do Tinkercad, tabela de pinos, montagem
 ├── cad/                   # STLs da carcaça escolhidos
-├── sumo/                  # firmware do robô sumô (sketch do Arduino IDE)
+├── sumo/                  # firmware do robô sumô (Arduino Uno)
 │   ├── sumo.ino           # programa principal (setup + loop + lógica)
 │   ├── config.h           # PINOS e constantes — ÚNICO lugar que muda ao religar fios
-│   ├── motor.h / motor.c  # módulo: controle dos motores via ponte H
+│   ├── platformio.ini     # config de build PlatformIO (placa/libs)
+│   ├── motor.h / motor.cpp  # módulo: controle dos motores via ponte H
 │   └── sensores.h / sensores.cpp  # módulo: VL53L0X (mux) + HC-SR04 (borda)
-└── rampa/                 # firmware do robô sobe-rampa
+└── rampa/                 # firmware do robô sobe-rampa (NodeMCU v3 / ESP8266)
     ├── rampa.ino
     ├── config.h
-    └── motor.h / motor.c
+    ├── platformio.ini
+    └── motor.h / motor.cpp
 ```
 
 ## Regra de ouro do projeto
 
 **Nenhum número de pino no meio do código.** Todos os pinos e constantes de calibração ficam em `config.h`, no topo, comentados. Mudou a ligação na protoboard → muda só o `config.h`.
 
-> O módulo `motor.c/.h` existe duplicado em `sumo/` e `rampa/` **de propósito**: cada sketch é autossuficiente, então mexer no de um não quebra o outro. Se corrigir um bug no motor, corrija nas duas cópias (ou avise o responsável do outro robô).
+> O módulo `motor.cpp/.h` existe duplicado em `sumo/` e `rampa/` **de propósito**: cada sketch é autossuficiente, então mexer no de um não quebra o outro. Se corrigir um bug no motor, corrija nas duas cópias (ou avise o responsável do outro robô).
 
 ## Onde está cada coisa
 

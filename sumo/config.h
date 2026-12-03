@@ -15,6 +15,9 @@ const int PIN_MOTOR_B_IN2 = 10;  // direção B
 const int PIN_MOTOR_A_PWM = 3;   // velocidade A (precisa ser ~)
 const int PIN_MOTOR_B_PWM = 11;  // velocidade B (precisa ser ~)
 
+// STBY do TB6612FNG: enable geral do driver (HIGH = habilitado)
+const int PIN_STBY = 8;
+
 // Velocidades (0 = parado, 255 = máximo)
 const int VEL_ATAQUE      = 255; // carga máxima no oponente
 const int VEL_BUSCA       = 150; // girando procurando o oponente
