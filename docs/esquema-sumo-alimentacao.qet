@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project title="Robo Sumo - Alimentacao 2x9V + TB6612" version="0.100">
+    <properties />
+    <newdiagrams>
+        <border displayrows="true" cols="17" displaycols="true" colsize="60" rows="8" rowsize="80" />
+        <inset title="" folio="%id/%total" author="Robos Sommerville" filename="" date="null" />
+        <conductors type="multi" />
+        <report label="%f-%l%c" />
+        <xrefs>
+            <xref type="coil" master_label="%f-%l%c" slave_label="(%f-%l%c)" />
+        </xrefs>
+    </newdiagrams>
+    <diagram title="Alimentacao - Robo SUMO" displayrows="true" displaycols="true" displayruler="true" cols="17" folio="%id/%total" height="660" colsize="60" order="1" rows="8" author="Robos Sommerville" filename="" date="null" rowsize="80">
+        <defaultconductor type="multi" />
+        <elements>
+            <element x="150" y="120" z="10" orientation="0" type="embed://import/pilha_9v.elmt" uuid="{a1000001-0000-4000-8000-000000000001}" prefix="" freezeLabel="false">
+                <terminals>
+                    <terminal x="0" y="-20" id="0" orientation="0" uuid="{70010000-0000-4000-8000-000000000001}" />
+                    <terminal x="0" y="20" id="1" orientation="2" uuid="{70010000-0000-4000-8000-000000000002}" />
+                </terminals>
+                <inputs>
+                    <input x="-45" y="2" text="B1 9V logica" />
+                </inputs>
+            </element>
+            <element x="150" y="200" z="10" orientation="0" type="embed://import/chave.elmt" uuid="{a1000002-0000-4000-8000-000000000002}" prefix="" freezeLabel="false">
+                <terminals>
+                    <terminal x="0" y="-10" id="2" orientation="0" uuid="{70010000-0000-4000-8000-000000000003}" />
+                    <terminal x="0" y="10" id="3" orientation="2" uuid="{70010000-0000-4000-8000-000000000004}" />
+                </terminals>
+                <inputs>
+                    <input x="-45" y="2" text="S1" />
+                </inputs>
+            </element>
+            <element x="150" y="320" z="10" orientation="0" type="embed://import/bloco2t.elmt" uuid="{a1000003-0000-4000-8000-000000000003}" prefix="" freezeLabel="false">
+                <terminals>
+                    <terminal x="0" y="-30" id="4" orientation="0" uuid="{70010000-0000-4000-8000-000000000005}" />
+                    <terminal x="0" y="30" id="5" orientation="2" uuid="{70010000-0000-4000-8000-000000000006}" />
+                </terminals>
+                <inputs>
+                    <input x="-45" y="2" text="UNO VIN&#10;+ SENSORES" />
+                </inputs>
+            </element>
+            <element x="260" y="320" z="10" orientation="0" type="embed://import/capacitor.elmt" uuid="{a1000004-0000-4000-8000-000000000004}" prefix="" freezeLabel="false">
+                <terminals>
+                    <terminal x="0" y="-20" id="6" orientation="0" uuid="{70010000-0000-4000-8000-000000000007}" />
+                    <terminal x="0" y="20" id="7" orientation="2" uuid="{70010000-0000-4000-8000-000000000008}" />
+                </terminals>
+                <inputs>
+                    <input x="-45" y="2" text="C2 100uF/25V" />
+                </inputs>
+            </element>
+            <element x="550" y="120" z="10" orientation="0" type="embed://import/pilha_9v.elmt" uuid="{a1000005-0000-4000-8000-000000000005}" prefix="" freezeLabel="false">
+                <terminals>
+                    <terminal x="0" y="-20" id="8" orientation="0" uuid="{70010000-0000-4000-8000-000000000009}" />
+                    <terminal x="0" y="20" id="9" orientation="2" uuid="{70010000-0000-4000-8000-000000000010}" />
+                </terminals>
+                <inputs>
+                    <input x="-45" y="2" text="B2 9V" />
+                </inputs>
+            </element>
+            <element x="690" y="120" z="10" orientation="0" type="embed://import/pilha_9v.elmt" uuid="{a1000006-0000-4000-8000-000000000006}" prefix="" freezeLabel="false">
+                <terminals>
+                    <terminal x="0" y="-20" id="10" orientation="0" uuid="{70010000-0000-4000-8000-000000000011}" />
+                    <terminal x="0" y="20" id="11" orientation="2" uuid="{70010000-0000-4000-8000-000000000012}" />
+                </terminals>
+                <inputs>
+                    <input x="-45" y="2" text="B3 9V" />
+                </inputs>
+            </element>
+            <element x="620" y="210" z="10" orientation="0" type="embed://import/chave.elmt" uuid="{a1000007-0000-4000-8000-000000000007}" prefix="" freezeLabel="false">
+                <terminals>
+                    <terminal x="0" y="-10" id="12" orientation="0" uuid="{70010000-0000-4000-8000-000000000013}" />
+                    <terminal x="0" y="10" id="13" orientation="2" uuid="{70010000-0000-4000-8000-000000000014}" />
+                </terminals>
+                <inputs>
+                    <input x="-45" y="2" text="S2" />
+                </inputs>
+            </element>
+            <element x="480" y="320" z="10" orientation="0" type="embed://import/capacitor.elmt" uuid="{a1000008-0000-4000-8000-000000000008}" prefix="" freezeLabel="false">
+                <terminals>
+                    <terminal x="0" y="-20" id="14" orientation="0" uuid="{70010000-0000-4000-8000-000000000015}" />
+                    <terminal x="0" y="20" id="15" orientation="2" uuid="{70010000-0000-4000-8000-000000000016}" />
+                </terminals>
+                <inputs>
+                    <input x="-45" y="2" text="C3 470uF/25V" />
+                </inputs>
+            </element>
+            <element x="620" y="320" z="10" orientation="0" type="embed://import/tb6612.elmt" uuid="{a1000009-0000-4000-8000-000000000009}" prefix="" freezeLabel="false">
+                <terminals>
+                    <terminal x="0" y="-30" id="16" orientation="0" uuid="{70010000-0000-4000-8000-000000000017}" />
+                    <terminal x="-60" y="0" id="17" orientation="3" uuid="{70010000-0000-4000-8000-000000000018}" />
+                    <terminal x="60" y="0" id="18" orientation="1" uuid="{70010000-0000-4000-8000-000000000019}" />
+                    <terminal x="0" y="30" id="19" orientation="2" uuid="{70010000-0000-4000-8000-000000000020}" />
+                </terminals>
+                <inputs>
+                    <input x="-45" y="2" text="TB6612FNG&#10;VM=8,4V" />
+                </inputs>
+            </element>
+            <element x="760" y="320" z="10" orientation="0" type="embed://import/capacitor.elmt" uuid="{a100000a-0000-4000-8000-00000000000a}" prefix="" freezeLabel="false">
+                <terminals>
+                    <terminal x="0" y="-20" id="20" orientation="0" uuid="{70010000-0000-4000-8000-000000000021}" />
+                    <terminal x="0" y="20" id="21" orientation="2" uuid="{70010000-0000-4000-8000-000000000022}" />
+                </terminals>
+                <inputs>
+                    <input x="-45" y="2" text="C4 100uF/25V" />
+                </inputs>
+            </element>
+            <element x="450" y="430" z="10" orientation="0" type="embed://import/motor_dc.elmt" uuid="{a100000b-0000-4000-8000-00000000000b}" prefix="" freezeLabel="false">
+                <terminals>
+                    <terminal x="0" y="-20" id="22" orientation="0" uuid="{70010000-0000-4000-8000-000000000023}" />
+                    <terminal x="0" y="20" id="23" orientation="2" uuid="{70010000-0000-4000-8000-000000000024}" />
+                </terminals>
+                <inputs>
+                    <input x="-45" y="2" text="M1 12V" />
+                </inputs>
+            </element>
+            <element x="790" y="430" z="10" orientation="0" type="embed://import/motor_dc.elmt" uuid="{a100000c-0000-4000-8000-00000000000c}" prefix="" freezeLabel="false">
+                <terminals>
+                    <terminal x="0" y="-20" id="24" orientation="0" uuid="{70010000-0000-4000-8000-000000000025}" />
+                    <terminal x="0" y="20" id="25" orientation="2" uuid="{70010000-0000-4000-8000-000000000026}" />
+                </terminals>
+                <inputs>
+                    <input x="-45" y="2" text="M2 9V" />
+                </inputs>
+            </element>
+            <element x="380" y="430" z="10" orientation="0" type="embed://import/capacitor.elmt" uuid="{a100000d-0000-4000-8000-00000000000d}" prefix="" freezeLabel="false">
+                <terminals>
+                    <terminal x="0" y="-20" id="26" orientation="0" uuid="{70010000-0000-4000-8000-000000000027}" />
+                    <terminal x="0" y="20" id="27" orientation="2" uuid="{70010000-0000-4000-8000-000000000028}" />
+                </terminals>
+                <inputs>
+                    <input x="-45" y="2" text="C5 ceramico" />
+                </inputs>
+            </element>
+            <element x="860" y="430" z="10" orientation="0" type="embed://import/capacitor.elmt" uuid="{a100000e-0000-4000-8000-00000000000e}" prefix="" freezeLabel="false">
+                <terminals>
+                    <terminal x="0" y="-20" id="28" orientation="0" uuid="{70010000-0000-4000-8000-000000000029}" />
+                    <terminal x="0" y="20" id="29" orientation="2" uuid="{70010000-0000-4000-8000-000000000030}" />
+                </terminals>
+                <inputs>
+                    <input x="-45" y="2" text="C6 ceramico" />
+                </inputs>
+            </element>
+        </elements>
+        <conductors>
+            <conductor element1="{a1000001-0000-4000-8000-000000000001}" element2="{a1000002-0000-4000-8000-000000000002}" terminal1="{70010000-0000-4000-8000-000000000001}" terminal2="{70010000-0000-4000-8000-000000000003}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="150" y="145" num="" />
+            <conductor element1="{a1000002-0000-4000-8000-000000000002}" element2="{a1000003-0000-4000-8000-000000000003}" terminal1="{70010000-0000-4000-8000-000000000004}" terminal2="{70010000-0000-4000-8000-000000000005}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="150" y="250" num="" />
+            <conductor element1="{a1000003-0000-4000-8000-000000000003}" element2="{a1000004-0000-4000-8000-000000000004}" terminal1="{70010000-0000-4000-8000-000000000005}" terminal2="{70010000-0000-4000-8000-000000000007}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="205" y="295" num="" />
+            <conductor element1="{a1000001-0000-4000-8000-000000000001}" element2="{a1000003-0000-4000-8000-000000000003}" terminal1="{70010000-0000-4000-8000-000000000002}" terminal2="{70010000-0000-4000-8000-000000000006}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="150" y="245" num="" />
+            <conductor element1="{a1000003-0000-4000-8000-000000000003}" element2="{a1000008-0000-4000-8000-000000000008}" terminal1="{70010000-0000-4000-8000-000000000006}" terminal2="{70010000-0000-4000-8000-000000000016}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="315" y="345" num="" />
+            <conductor element1="{a1000008-0000-4000-8000-000000000008}" element2="{a1000004-0000-4000-8000-000000000004}" terminal1="{70010000-0000-4000-8000-000000000016}" terminal2="{70010000-0000-4000-8000-000000000008}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="370" y="340" num="" />
+            <conductor element1="{a1000004-0000-4000-8000-000000000004}" element2="{a1000009-0000-4000-8000-000000000009}" terminal1="{70010000-0000-4000-8000-000000000008}" terminal2="{70010000-0000-4000-8000-000000000020}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="440" y="345" num="" />
+            <conductor element1="{a1000009-0000-4000-8000-000000000009}" element2="{a100000a-0000-4000-8000-00000000000a}" terminal1="{70010000-0000-4000-8000-000000000020}" terminal2="{70010000-0000-4000-8000-000000000022}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="690" y="345" num="" />
+            <conductor element1="{a1000009-0000-4000-8000-000000000009}" element2="{a100000b-0000-4000-8000-00000000000b}" terminal1="{70010000-0000-4000-8000-000000000020}" terminal2="{70010000-0000-4000-8000-000000000024}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="535" y="400" num="" />
+            <conductor element1="{a100000b-0000-4000-8000-00000000000b}" element2="{a100000d-0000-4000-8000-00000000000d}" terminal1="{70010000-0000-4000-8000-000000000024}" terminal2="{70010000-0000-4000-8000-000000000028}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="415" y="450" num="" />
+            <conductor element1="{a100000b-0000-4000-8000-00000000000b}" element2="{a100000c-0000-4000-8000-00000000000c}" terminal1="{70010000-0000-4000-8000-000000000024}" terminal2="{70010000-0000-4000-8000-000000000026}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="620" y="450" num="" />
+            <conductor element1="{a100000c-0000-4000-8000-00000000000c}" element2="{a100000e-0000-4000-8000-00000000000e}" terminal1="{70010000-0000-4000-8000-000000000026}" terminal2="{70010000-0000-4000-8000-000000000030}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="825" y="450" num="" />
+            <conductor element1="{a1000005-0000-4000-8000-000000000005}" element2="{a1000006-0000-4000-8000-000000000006}" terminal1="{70010000-0000-4000-8000-000000000009}" terminal2="{70010000-0000-4000-8000-000000000011}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="620" y="100" num="" />
+            <conductor element1="{a1000005-0000-4000-8000-000000000005}" element2="{a1000006-0000-4000-8000-000000000006}" terminal1="{70010000-0000-4000-8000-000000000010}" terminal2="{70010000-0000-4000-8000-000000000012}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="620" y="140" num="" />
+            <conductor element1="{a1000005-0000-4000-8000-000000000005}" element2="{a1000008-0000-4000-8000-000000000008}" terminal1="{70010000-0000-4000-8000-000000000010}" terminal2="{70010000-0000-4000-8000-000000000015}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="515" y="220" num="" />
+            <conductor element1="{a1000008-0000-4000-8000-000000000008}" element2="{a100000a-0000-4000-8000-00000000000a}" terminal1="{70010000-0000-4000-8000-000000000015}" terminal2="{70010000-0000-4000-8000-000000000021}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="620" y="300" num="" />
+            <conductor element1="{a1000005-0000-4000-8000-000000000005}" element2="{a1000007-0000-4000-8000-000000000007}" terminal1="{70010000-0000-4000-8000-000000000009}" terminal2="{70010000-0000-4000-8000-000000000013}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="585" y="150" num="" />
+            <conductor element1="{a1000007-0000-4000-8000-000000000007}" element2="{a1000009-0000-4000-8000-000000000009}" terminal1="{70010000-0000-4000-8000-000000000014}" terminal2="{70010000-0000-4000-8000-000000000017}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="620" y="255" num="" />
+            <conductor element1="{a1000009-0000-4000-8000-000000000009}" element2="{a100000b-0000-4000-8000-00000000000b}" terminal1="{70010000-0000-4000-8000-000000000018}" terminal2="{70010000-0000-4000-8000-000000000023}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="505" y="365" num="" />
+            <conductor element1="{a1000009-0000-4000-8000-000000000009}" element2="{a100000c-0000-4000-8000-00000000000c}" terminal1="{70010000-0000-4000-8000-000000000019}" terminal2="{70010000-0000-4000-8000-000000000025}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="735" y="365" num="" />
+            <conductor element1="{a100000b-0000-4000-8000-00000000000b}" element2="{a100000d-0000-4000-8000-00000000000d}" terminal1="{70010000-0000-4000-8000-000000000023}" terminal2="{70010000-0000-4000-8000-000000000027}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="415" y="410" num="" />
+            <conductor element1="{a100000c-0000-4000-8000-00000000000c}" element2="{a100000e-0000-4000-8000-00000000000e}" terminal1="{70010000-0000-4000-8000-000000000025}" terminal2="{70010000-0000-4000-8000-000000000029}" terminalname1="" terminalname2="" freezeLabel="false" type="multi" x="825" y="410" num="" />
+        </conductors>
+    </diagram>
+    <collection>
+        <category name="import">
+            <names>
+                <name lang="pt">Elementos importados</name>
+                <name lang="en">Imported elements</name>
+            </names>
+            <element name="pilha_9v.elmt">
+                <definition width="40" version="0.100" hotspot_x="20" hotspot_y="30" height="60" type="element" orientation="dnny">
+                    <uuid uuid="{b1000001-0000-4000-8000-000000000001}" />
+                    <names>
+                        <name lang="pt">Pilha 9V</name>
+                        <name lang="en">9V battery</name>
+                    </names>
+                    <informations>Robos Sommerville</informations>
+                    <description>
+                        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-20" x1="0" y2="-6" x2="0" />
+                        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="6" x1="0" y2="20" x2="0" />
+                        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" y1="-6" x1="-12" y2="-6" x2="12" />
+                        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="6" x1="-6" y2="6" x2="6" />
+                        <input x="10" y="-10" size="6" rotate="true" text="+" />
+                        <input x="14" y="2" size="6" rotate="true" text="_" />
+                        <terminal uuid="{b1000101-0000-4000-8000-000000000001}" name="" x="0" y="-20" orientation="n" type="Generic" />
+                        <terminal uuid="{b1000101-0000-4000-8000-000000000002}" name="" x="0" y="20" orientation="s" type="Generic" />
+                    </description>
+                </definition>
+            </element>
+            <element name="chave.elmt">
+                <definition width="40" version="0.100" hotspot_x="20" hotspot_y="20" height="40" type="element" orientation="dnny">
+                    <uuid uuid="{b1000002-0000-4000-8000-000000000001}" />
+                    <names>
+                        <name lang="pt">Chave</name>
+                        <name lang="en">Switch</name>
+                    </names>
+                    <informations>Robos Sommerville</informations>
+                    <description>
+                        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10" x1="0" y2="-3" x2="0" />
+                        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="10" x1="0" y2="3" x2="0" />
+                        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-3" x1="0" y2="7" x2="10" />
+                        <input x="12" y="0" size="6" rotate="true" text="_" />
+                        <terminal uuid="{b1000201-0000-4000-8000-000000000001}" name="" x="0" y="-10" orientation="n" type="Generic" />
+                        <terminal uuid="{b1000201-0000-4000-8000-000000000002}" name="" x="0" y="10" orientation="s" type="Generic" />
+                    </description>
+                </definition>
+            </element>
+            <element name="capacitor.elmt">
+                <definition width="40" version="0.100" hotspot_x="20" hotspot_y="30" height="60" type="element" orientation="dnny">
+                    <uuid uuid="{b1000003-0000-4000-8000-000000000001}" />
+                    <names>
+                        <name lang="pt">Capacitor eletrolitico</name>
+                        <name lang="en">Electrolytic capacitor</name>
+                    </names>
+                    <informations>Robos Sommerville</informations>
+                    <description>
+                        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-20" x1="0" y2="-3" x2="0" />
+                        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="3" x1="0" y2="20" x2="0" />
+                        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-3" x1="-10" y2="-3" x2="10" />
+                        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="3" x1="-10" y2="3" x2="10" />
+                        <input x="-12" y="-10" size="6" rotate="true" text="+" />
+                        <input x="8" y="0" size="6" rotate="true" text="_" />
+                        <terminal uuid="{b1000301-0000-4000-8000-000000000001}" name="" x="0" y="-20" orientation="n" type="Generic" />
+                        <terminal uuid="{b1000301-0000-4000-8000-000000000002}" name="" x="0" y="20" orientation="s" type="Generic" />
+                    </description>
+                </definition>
+            </element>
+            <element name="motor_dc.elmt">
+                <definition width="50" version="0.100" hotspot_x="25" hotspot_y="30" height="60" type="element" orientation="dnny">
+                    <uuid uuid="{b1000004-0000-4000-8000-000000000001}" />
+                    <names>
+                        <name lang="pt">Motor DC</name>
+                        <name lang="en">DC motor</name>
+                    </names>
+                    <informations>Robos Sommerville</informations>
+                    <description>
+                        <circle x="-15" y="-15" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="30" />
+                        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-20" x1="0" y2="-15" x2="0" />
+                        <line length1="1.5" length2="1.5" antialias="false" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="15" x1="0" y2="20" x2="0" />
+                        <input x="-6" y="0" size="8" text="M" />
+                        <input x="-38" y="0" size="6" rotate="true" text="_" />
+                        <terminal uuid="{b1000401-0000-4000-8000-000000000001}" name="" x="0" y="-20" orientation="n" type="Generic" />
+                        <terminal uuid="{b1000401-0000-4000-8000-000000000002}" name="" x="0" y="20" orientation="s" type="Generic" />
+                    </description>
+                </definition>
+            </element>
+            <element name="bloco2t.elmt">
+                <definition width="100" version="0.100" hotspot_x="50" hotspot_y="40" height="70" type="element" orientation="dnny">
+                    <uuid uuid="{b1000005-0000-4000-8000-000000000001}" />
+                    <names>
+                        <name lang="pt">Bloco (carga 2 terminais)</name>
+                        <name lang="en">Block (2 terminals)</name>
+                    </names>
+                    <informations>Robos Sommerville</informations>
+                    <description>
+                        <rect x1="-50" y1="-30" x2="50" y2="30" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+                        <input x="-45" y="2" size="6" rotate="true" text="_" />
+                        <terminal uuid="{b1000501-0000-4000-8000-000000000001}" name="" x="0" y="-30" orientation="n" type="Generic" />
+                        <terminal uuid="{b1000501-0000-4000-8000-000000000002}" name="" x="0" y="30" orientation="s" type="Generic" />
+                    </description>
+                </definition>
+            </element>
+            <element name="tb6612.elmt">
+                <definition width="120" version="0.100" hotspot_x="60" hotspot_y="40" height="70" type="element" orientation="dnny">
+                    <uuid uuid="{b1000006-0000-4000-8000-000000000001}" />
+                    <names>
+                        <name lang="pt">TB6612FNG</name>
+                    </names>
+                    <informations>Robos Sommerville</informations>
+                    <description>
+                        <rect x1="-60" y1="-30" x2="60" y2="30" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+                        <input x="-30" y="2" size="6" rotate="true" text="_" />
+                        <input x="20" y="20" size="5" text="OUT A" />
+                        <input x="20" y="-25" size="5" text="OUT B" />
+                        <input x="-30" y="-25" size="5" text="VM" />
+                        <input x="-30" y="20" size="5" text="GND" />
+                        <terminal uuid="{b1000601-0000-4000-8000-000000000001}" name="VM" x="0" y="-30" orientation="n" type="Generic" />
+                        <terminal uuid="{b1000601-0000-4000-8000-000000000002}" name="OUTA" x="-60" y="0" orientation="w" type="Generic" />
+                        <terminal uuid="{b1000601-0000-4000-8000-000000000003}" name="OUTB" x="60" y="0" orientation="e" type="Generic" />
+                        <terminal uuid="{b1000601-0000-4000-8000-000000000004}" name="GND" x="0" y="30" orientation="s" type="Generic" />
+                    </description>
+                </definition>
+            </element>
+        </category>
+    </collection>
+</project>
